@@ -1,6 +1,11 @@
 # CONDA: A Connectivity-Aware Dynamic Index for Approximate Nearest Neighbor Search over Evolving Data
+This repository contains the implementation, datasets, and execution scripts for reproducing the experimental results presented in our paper:
 
-This repository contains the source code, datasets, and execution scripts required to reproduce the experimental results presented in our paper. Specifically, we provide scripts to compare **CONDA** with **FreshVamana** and **IPVamana**. 
+> **CONDA: A Connectivity-Aware Dynamic Index for Approximate Nearest Neighbor Search over Evolving Data**  
+> *Proceedings of the VLDB Endowment (PVLDB), Volume 19, 2026*  
+> [Paper](https://doi.org/10.14778/3836663.3836694)
+
+Specifically, we provide scripts to compare **CONDA** with **FreshVamana** and **IPVamana**.
 
 This implementation builds on components from [DiskANN](https://github.com/microsoft/DiskANN) and [NSG](https://github.com/ZJULearning/nsg).
 
@@ -101,3 +106,24 @@ bash scripts/parse_result.sh
 ```
 
 > **Note**: If some dataset files cannot be downloaded during Step 1, for example due to network issues or upstream hosting constraints, refer to the upstream `big-ann-benchmarks` repository linked in Section 3. Missing datasets will cause the corresponding experiments to be skipped automatically.
+
+## 6. Citation
+
+If you use CONDA in your research, please cite our paper:
+
+```bibtex
+@article{lee2026conda,
+  title={CONDA: A Connectivity-Aware Dynamic Index for Approximate Nearest Neighbor Search over Evolving Data},
+  author={Lee, Darae and Kim, Min-Soo},
+  journal={Proceedings of the VLDB Endowment},
+  volume={19},
+  number={11},
+  pages={3357--3370},
+  year={2026},
+  publisher={VLDB Endowment}
+}
+```
+
+## 7. Contact
+
+For questions about CONDA or this repository, please contact: 2darae2@gmail.com
