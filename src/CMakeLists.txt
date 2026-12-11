@@ -6,5 +6,5 @@ list(REMOVE_ITEM CPP_SOURCES "${CMAKE_CURRENT_SOURCE_DIR}/conda_internals.cpp")
 add_library(${PROJECT_NAME} ${CPP_SOURCES})
 add_library(${PROJECT_NAME}_s STATIC ${CPP_SOURCES})
 
-target_link_libraries(${PROJECT_NAME} ${PROJECT_SOURCE_DIR}/lib/libconda_internals.a)
-target_link_libraries(${PROJECT_NAME}_s ${PROJECT_SOURCE_DIR}/lib/libconda_internals.a)
+target_link_libraries(${PROJECT_NAME} "${CONDA_INTERNALS_ARCHIVE}")
+target_link_libraries(${PROJECT_NAME}_s "${CONDA_INTERNALS_ARCHIVE}")

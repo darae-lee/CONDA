@@ -4,8 +4,9 @@
 #ifndef EFANNA2E_DISTANCE_H
 #define EFANNA2E_DISTANCE_H
 
+#if defined(__AVX2__) || defined(__SSE2__)
 #include <immintrin.h>
-#include <x86intrin.h>
+#endif
 #include <atomic>
 #include <cmath>
 #include <cstdint>

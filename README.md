@@ -12,6 +12,7 @@ This implementation builds on components from [DiskANN](https://github.com/micro
 ## 1. Hardware and Software Requirements
 
 - **OS**: Linux (Ubuntu 20.04/22.04 recommended)
+- **CPU**: x86-64-v3 (including AVX2 and FMA), or AArch64 (Armv8-A)
 - **Compiler**: GCC with C++17 support
 - **Dependencies**: 
   - CMake (>= 3.8)
@@ -21,6 +22,8 @@ This implementation builds on components from [DiskANN](https://github.com/micro
   - Python 3.8+ (for graph generation and evaluation scripts)
   
 ## 2. Setup and Build
+
+CMake selects `lib/libconda_internals.a` on x86-64 and `lib/libconda_internals_aarch64.a` on AArch64. The AArch64 build uses the scalar distance implementations in `include/distance.h`.
 
 Install the Python requirements used by the evaluation and plotting scripts, then build the project:
 
